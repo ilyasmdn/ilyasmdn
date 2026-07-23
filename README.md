@@ -50,15 +50,11 @@ I'm currently expanding my expertise in **Java & Spring Boot**, while continuing
 - Postman
 - Linux
 
-## 📈 GitHub Stats
-
-[![Ilyas's GitHub Stats](https://gh-readme-profile.vercel.app/api?username=ilyasmdn&theme=tokyonight)](https://github.com/ilyasmdn)
-
 ## 🌍 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ilyas-blue?logo=linkedin)](https://www.linkedin.com/in/ilyas-elmadni/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ilyasmdn.me-blue?logo=google-chrome)](https://www.ilyasmdn.me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ilyasmdn.dev-blue?logo=google-chrome)](https://www.ilyasmdn.dev)
 
 ## 💡 Interests
 
