@@ -1,24 +1,84 @@
 # Hi, I'm Ilyas 👋
 
-I'm a Software Engineering student from El Jadida, Morocco 🇲🇦.  
-I build **web and mobile applications**, focus on **full-stack development**, and love **automation & smart systems**.  
-Currently working on projects that integrate **Next.js, Tailwind, and security-focused backend systems**.
+Software Engineering student from **Morocco 🇲🇦** passionate about building reliable software, scalable backend systems, and modern web applications.
 
-## 🛠️ My Skills
+I'm currently expanding my expertise in **Java & Spring Boot**, while continuing to build full-stack applications with modern JavaScript technologies. I enjoy designing software that is clean, secure, and maintainable.
 
-- **Frontend:** React.js, Next.js, TailwindCSS, ShadCN UI  
-- **Backend:** Node.js, Express.js, PostgreSQL, MongoDB  
-- **Other:** Git, DevOps, Docker, Security, Automation
+---
 
-## 📊 GitHub Stats
+## 🚀 What I'm Working On
+
+- 💼 Software Engineering Intern at **OCP Group**
+- ☕ Learning **Java, Spring Boot & Spring Data JPA**
+- 🌐 Building full-stack web applications
+- 🏗️ Exploring software architecture, REST APIs, and enterprise development
+- 🤖 Interested in automation and developer productivity
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+
+- Java
+- TypeScript
+- JavaScript
+- SQL
+
+### Frontend
+
+- React
+- Next.js
+- Tailwind CSS
+- ShadCN UI
+
+### Backend
+
+- Spring Boot
+- Spring Data JPA
+- Node.js
+- Express.js
+
+### Databases
+
+- PostgreSQL
+- MySQL
+- MongoDB
+- Firebase
+
+### Tools
+
+- Git & GitHub
+- Docker
+- Maven
+- Postman
+- Linux
+
+---
+
+## 📈 GitHub Stats
 
 [![Ilyas's GitHub Stats](https://gh-readme-profile.vercel.app/api?username=ilyasmdn&theme=tokyonight)](https://github.com/ilyasmdn)
 
-## 🌐 Connect with me
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ilyas-blue?logo=linkedin)](https://www.linkedin.com/in/ilyas-elmadni/)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-blue?logo=google-chrome)](https://www.ilyasmdn.me)
+## 🌍 Connect With Me
 
-### ⚡ Fun Fact
-I love solving **complex problems efficiently** and building systems that **just work** — kind of like a mechanic for code.  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ilyas-blue?logo=linkedin)](https://www.linkedin.com/in/ilyas-elmadni/)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ilyasmdn.me-blue?logo=google-chrome)](https://www.ilyasmdn.me)
+
+---
+
+## 💡 Interests
+
+- Enterprise Software
+- Backend Engineering
+- Software Architecture
+- Cloud & DevOps
+- Automation
+- Cybersecurity
+
+---
+
+> *"Building software that is simple to use, reliable to run, and enjoyable to maintain."*
