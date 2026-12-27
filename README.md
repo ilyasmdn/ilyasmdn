@@ -1,68 +1,47 @@
-# Hi, I'm Ilyas 👋
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
+  <img src="assets/signature-light.svg" width="100%" alt="Ilyas El Madni · إلياس, with paired transaction lines">
+</picture>
 
-Software Engineering student from **Morocco 🇲🇦** passionate about building reliable software, scalable backend systems, and modern web applications.
+# Java backend. Full-stack delivery.
 
-I'm currently expanding my expertise in **Java & Spring Boot**, while continuing to build full-stack applications with modern JavaScript technologies. I enjoy designing software that is clean, secure, and maintainable.
+I'm Ilyas, a software engineering student at ESI Rabat. I build Java services and full-stack applications with a focus on clear data models, reliable workflows and usable interfaces.
 
-## 🚀 What I'm Working On
+<a href="https://ilyasmdn.dev"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg">
+  <img src="assets/portfolio-light.svg" height="36" alt="Portfolio">
+</picture></a>
+<a href="https://www.linkedin.com/in/ilyas-elmadni/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
+  <img src="assets/linkedin-light.svg" height="36" alt="LinkedIn">
+</picture></a>
 
-- 💼 Software Engineering Intern at **OCP Group**
-- ☕ Learning **Java, Spring Boot & Spring Data JPA**
-- 🌐 Building full-stack web applications
-- 🏗️ Exploring software architecture, REST APIs, and enterprise development
-- 🤖 Interested in automation and developer productivity
+## Featured work
 
-## 🛠 Tech Stack
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/corebank-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/corebank-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/corebank-flow-dark.svg">
+  <img src="assets/corebank-flow-light.svg" width="100%" alt="CoreBank transfer workflow from request through accounts and balances to a transaction record">
+</picture>
 
-### Languages
+**[CoreBank](https://github.com/ilyasmdn/corebank)** is a simulated digital banking backend I built independently. It models accounts, deposits, withdrawals and transfers with transaction records and audit logging. The Java and Spring Boot service uses PostgreSQL, database migrations and automated tests.
 
-- Java
-- TypeScript
-- JavaScript
-- SQL
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/snaphire-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/snaphire-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snaphire-flow-dark.svg">
+  <img src="assets/snaphire-flow-light.svg" width="100%" alt="SnapHire interview workflow from role and level to generated questions, voice session and feedback">
+</picture>
 
-### Frontend
+**[SnapHire](https://github.com/ilyasmdn/snaphire)** is an AI mock-interview SaaS I designed and developed. It generates interview questions, supports voice sessions and presents feedback and performance analytics. Built with Next.js, TypeScript and Firebase. [Visit SnapHire](https://snaphire.pro).
 
-- React
-- Next.js
-- Tailwind CSS
-- ShadCN UI
+## Experience
 
-### Backend
+At **OCP Group**, I completed software engineering and full-stack internships, developing internal web applications for operational workflows. I'm completing my engineering degree in information systems at ESI Rabat.
 
-- Spring Boot
-- Spring Data JPA
-- Node.js
-- Express.js
+## Tools I work with
 
-### Databases
-
-- PostgreSQL
-- MySQL
-- MongoDB
-- Firebase
-
-### Tools
-
-- Git & GitHub
-- Docker
-- Maven
-- Postman
-- Linux
-
-## 🌍 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ilyas-blue?logo=linkedin)](https://www.linkedin.com/in/ilyas-elmadni/)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-ilyasmdn.dev-blue?logo=google-chrome)](https://www.ilyasmdn.dev)
-
-## 💡 Interests
-
-- Enterprise Software
-- Backend Engineering
-- Software Architecture
-- Cloud & DevOps
-- Automation
-- Cybersecurity
-
-> *"Building software that is simple to use, reliable to run, and enjoyable to maintain."*
+Java · Spring Boot · TypeScript · React · Next.js · PostgreSQL · Docker · Git
