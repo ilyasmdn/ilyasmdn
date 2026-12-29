@@ -40,7 +40,17 @@ I'm Ilyas, a software engineering student at ESI Rabat. I build Java services an
 
 ## Experience
 
-At **OCP Group**, I completed software engineering and full-stack internships, developing internal web applications for operational workflows. I'm completing my engineering degree in information systems at ESI Rabat.
+**OCP Group · Software Engineering Intern · Jul–Aug 2026**
+
+- Built a full-stack application that replaced 15 Excel workbooks used to track liquid-additive deliveries and stock.
+- Implemented weight-discrepancy calculations and live stock updates using Java, Spring Boot, PostgreSQL, React and TypeScript. Deployed the application with Docker.
+
+**OCP Group · Full-Stack Web Development Intern · Jul 2025**
+
+- Built an internal application to consolidate manual request handling, from requirements gathering through deployment.
+- Developed the interface, API and data layer with Next.js, Node.js, PostgreSQL and Prisma.
+
+I'm completing my engineering degree in information systems at ESI Rabat.
 
 ## Tools I work with
 
