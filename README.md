@@ -36,7 +36,7 @@ I'm Ilyas, a software engineering student at ESI Rabat. I build Java services an
   <img src="assets/snaphire-flow-light.svg" width="100%" alt="SnapHire interview workflow from role and level to generated questions, voice session and feedback">
 </picture>
 
-**[SnapHire](https://github.com/ilyasmdn/snaphire)** is an AI mock-interview SaaS I designed and developed. It generates interview questions, supports voice sessions and presents feedback and performance analytics. Built with Next.js, TypeScript and Firebase. [Visit SnapHire](https://snaphire.pro).
+**[SnapHire](https://github.com/ilyasmdn/snaphire)** is an AI mock-interview SaaS I designed and developed. It generates interview questions, supports voice sessions and presents feedback and performance analytics. Built with Next.js, TypeScript and Firebase.
 
 ## Experience
 
